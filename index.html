@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Video Player</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <h1><strong>lecteur</strong> personnalisé</h1>
+
+    <figure id="videoContainer">
+      <video id="video" controls preload="metadata">
+        <source src="./ressources/video.mp4" type="video/mp4" />
+      </video>
+
+      <ul id="video-controls" class="controls">
+        <li>
+          <button id="play-pause" type="button">
+            <img src="./ressources/play.svg" alt="play & pause" />
+          </button>
+        </li>
+
+        <li class="progress">
+          <progress id="progress" value="0" min="0"></progress>
+          <span id="duration">0:00 / 0:00</span>
+        </li>
+
+        <li>
+          <button id="mute" type="button">
+            <img src="./ressources/unmute.svg" alt="mute" />
+          </button>
+        </li>
+
+        <li id="volume-range">
+          <input
+            type="range"
+            id="volume"
+            step="any"
+            value="100"
+            min="0"
+            max="100"
+          />
+        </li>
+
+        <li>
+          <button id="fullscreen" type="button">
+            <img src="./ressources/fullscreen.svg" alt="fullscreen" />
+          </button>
+        </li>
+      </ul>
+    </figure>
+
+    <script src="app.js"></script>
+  </body>
+</html>
